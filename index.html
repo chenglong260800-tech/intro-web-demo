@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codex 与 VPN 使用说明</title>
+    <meta
+      name="description"
+      content="面向企业管理者的 Codex 与 VPN 使用说明页，涵盖使用规范、项目管理、权限设置和续费提醒。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&family=IBM+Plex+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell" id="top">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">C</span>
+            <div>
+              <p class="eyebrow">企业使用指南</p>
+              <h1>Codex 与 VPN 使用说明</h1>
+            </div>
+          </div>
+          <a class="top-link" href="https://chatgpt.com/" target="_blank" rel="noreferrer">
+            打开 ChatGPT
+          </a>
+        </nav>
+
+        <div class="hero-grid">
+          <section class="hero-copy">
+            <div class="hero-panel">
+              <p class="section-tag">管理层快速理解版</p>
+              <h2>把网络环境、项目边界和执行习惯管住，AI 才能稳定变成生产力。</h2>
+              <p class="lead">
+                这份页面适合直接向企业老板或管理层演示，重点解释 Codex 的使用方式、VPN
+                的注意事项，以及日常维护与续费安排。
+              </p>
+              <div class="hero-actions">
+                <a class="button primary" href="#vpn">查看 VPN 规范</a>
+                <a class="button secondary" href="#codex">查看 Codex 流程</a>
+              </div>
+            </div>
+
+            <div class="metrics">
+              <article>
+                <span>1 台电脑</span>
+                <strong>尽量专机专用</strong>
+                <p>避免频繁安装软件，减少环境干扰和账号风险。</p>
+              </article>
+              <article>
+                <span>1 个项目</span>
+                <strong>1 个独立文件夹</strong>
+                <p>不同业务分仓管理，便于追溯、交接和持续执行。</p>
+              </article>
+              <article>
+                <span>2 类续费</span>
+                <strong>VPN / ChatGPT / Codex</strong>
+                <p>VPN 建议一年内联系续费，AI 服务建议三个月内确认续费安排。</p>
+              </article>
+            </div>
+          </section>
+
+          <aside class="hero-visual" aria-label="使用概览">
+            <div class="visual-card visual-main">
+              <p class="visual-label">核心原则</p>
+              <ul class="signal-list">
+                <li>下载软件、使用微信前先关闭 VPN</li>
+                <li>VPN 长期固定一个地区节点，不频繁切换</li>
+                <li>Codex 每个项目必须使用独立文件夹</li>
+                <li>执行任务期间电脑保持开启并接电</li>
+              </ul>
+            </div>
+            <div class="visual-row">
+              <div class="visual-card">
+                <p class="visual-label">推荐节点</p>
+                <strong>台湾 / 美国</strong>
+                <span>长期稳定使用一个即可</span>
+              </div>
+              <div class="visual-card">
+                <p class="visual-label">建议工作目录</p>
+                <strong>文稿 / Workspace</strong>
+                <span>项目文件夹尽量避免中文路径</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </header>
+
+      <main>
+        <section class="section" id="vpn">
+          <div class="section-heading">
+            <p class="section-tag">Part 01</p>
+            <h2>VPN 使用规范</h2>
+            <p>VPN 是基础设施，不是随时切来切去的工具。稳定、克制、可预期，最重要。</p>
+          </div>
+
+          <div class="card-grid two">
+            <article class="info-card priority">
+              <h3>必须遵守的四条规则</h3>
+              <ol class="ordered-list">
+                <li>下载东西前先关闭 VPN，使用微信前也先关闭 VPN。</li>
+                <li>VPN 只持续使用一个地区节点，建议台湾或美国，不要频繁切换。</li>
+                <li>尽可能减少在这台电脑上下载新的 App，保持工作环境稳定。</li>
+                <li>建议一年内联系续费 VPN，也可在 Chrome 已登录标签页中自行续费。</li>
+              </ol>
+            </article>
+
+            <article class="info-card">
+              <h3>工具说明</h3>
+              <p class="mini-label">推荐工具</p>
+              <p class="tool-name">Shadowrocket</p>
+              <p>
+                打开后右上角可以快速控制连接状态。正式演示时，可在这里补入实际操作截图，帮助管理层快速识别按钮位置。
+              </p>
+              <figure class="shot-card">
+                <img src="./assets/shadowrocket-shortcut.png" alt="Shadowrocket 右上角快捷控制位置" />
+                <figcaption>右上角图标区域可快速控制 VPN 状态。</figcaption>
+              </figure>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="codex">
+          <div class="section-heading">
+            <p class="section-tag">Part 02</p>
+            <h2>Codex 的正确使用方法</h2>
+            <p>Codex 更像一个持续执行的工程助手，前提是项目边界清晰、权限完整、运行环境稳定。</p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-index">01</span>
+              <div>
+                <h3>先建立标准工作目录</h3>
+                <p>
+                  建议在“文稿 / Workspace”内统一管理项目，每个项目单独创建文件夹，避免把多个业务混在一起。
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-index">02</span>
+              <div>
+                <h3>尽量避免中文路径</h3>
+                <p>
+                  文件夹命名优先使用英文、数字和连字符，这样更利于命令行工具、脚本和跨系统协作稳定运行。
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-index">03</span>
+              <div>
+                <h3>不同项目必须使用不同文件夹</h3>
+                <p>
+                  一个项目一个目录，便于记录上下文、追踪文件变更，也能避免 Codex 在不同业务之间读取到混杂信息。
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-index">04</span>
+              <div>
+                <h3>给 Codex 全部权限</h3>
+                <p>
+                  使用前应确认系统权限已完整开放，否则 Codex 在读取、修改、执行任务时会频繁中断，影响效率和成功率。
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-index">05</span>
+              <div>
+                <h3>执行期间电脑必须保持开启</h3>
+                <p>
+                  Codex 的执行过程依赖本机持续运行，电脑不能合盖休眠，且应保持接电。我已按你的说明将这一要求体现在页面里。
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="card-grid three">
+            <article class="info-card">
+              <h3>项目目录建议</h3>
+              <div class="path-box">
+                <span>推荐结构</span>
+                <strong>文稿 / Workspace / 项目名称</strong>
+              </div>
+              <p>
+                例如：<code>Workspace/sales-dashboard</code>、<code>Workspace/brand-site</code>、
+                <code>Workspace/internal-tools</code>。
+              </p>
+              <figure class="shot-card">
+                <img src="./assets/workspace-folder.png" alt="在文稿目录创建项目文件夹" />
+                <figcaption>建议直接在“文稿”里创建项目文件夹，统一管理工作目录。</figcaption>
+              </figure>
+            </article>
+
+            <article class="info-card">
+              <h3>选择现有项目文件夹</h3>
+              <p>进入 Codex 后，优先选择已有项目文件夹，不同项目不要混在同一个目录里。</p>
+              <figure class="shot-card">
+                <img src="./assets/use-existing-folder.png" alt="Codex 中选择现有文件夹" />
+                <figcaption>从 `Use an existing folder` 进入，绑定当前项目目录。</figcaption>
+              </figure>
+            </article>
+
+            <article class="info-card">
+              <h3>权限配置提醒</h3>
+              <p>
+                建议把权限选项设置为 Full access。这样 Codex 在读取、修改和执行任务时不会频繁被权限打断。
+              </p>
+              <figure class="shot-card">
+                <img src="./assets/full-access.png" alt="Codex 权限 Full access 设置" />
+                <figcaption>默认权限建议选 Full access，适合持续执行型任务。</figcaption>
+              </figure>
+            </article>
+          </div>
+
+          <div class="card-grid one">
+            <article class="info-card">
+              <h3>备用 AI 入口</h3>
+              <p>
+                浏览器也可以直接使用 ChatGPT，适合快速提问、写文案、做思路整理。
+              </p>
+              <a class="inline-link" href="https://chatgpt.com/" target="_blank" rel="noreferrer">
+                https://chatgpt.com/
+              </a>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="billing">
+          <div class="section-heading">
+            <p class="section-tag">Part 03</p>
+            <h2>续费与维护节奏</h2>
+            <p>为了避免中断，建议把服务续费和设备维护当作固定的经营动作，而不是临时想起再处理。</p>
+          </div>
+
+          <div class="card-grid two">
+            <article class="info-card accent">
+              <h3>建议时间表</h3>
+              <div class="schedule">
+                <div>
+                  <span>3 个月内</span>
+                  <strong>联系我处理 ChatGPT / Codex 付费</strong>
+                </div>
+                <div>
+                  <span>1 年内</span>
+                  <strong>联系我续费 VPN 或自行在 Chrome 标签中续费</strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <h3>设备维护原则</h3>
+              <ul class="check-list">
+                <li>保持电脑有电并尽量接通电源</li>
+                <li>不要把工作电脑变成高频娱乐下载设备</li>
+                <li>项目文件夹长期保留，方便持续追加任务</li>
+                <li>账号、订阅与节点信息尽量固定管理人</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="other">
+          <div class="section-heading">
+            <p class="section-tag">Part 04</p>
+            <h2>其他设置</h2>
+            <p>把基础体验也顺手设好，后续使用会顺畅很多。</p>
+          </div>
+
+          <div class="card-grid two">
+            <article class="info-card">
+              <h3>指纹设置</h3>
+              <p>进入“设置 - 触控 ID 与密码”，可以配置指纹，提升日常解锁与授权效率。</p>
+              <figure class="shot-card">
+                <img src="./assets/touch-id-settings.png" alt="Mac 触控 ID 与密码设置界面" />
+                <figcaption>在系统设置里打开“触控 ID 与密码”，按需开启相关选项。</figcaption>
+              </figure>
+            </article>
+
+            <article class="info-card note-card">
+              <h3>适合给老板的结论</h3>
+              <p>
+                这套工具不是“装上就能自动跑”，而是需要网络、权限、文件夹管理和续费安排共同配合。只要规范执行，Codex
+                可以长期承担文档、代码、流程和自动化类工作。
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div>
+          <p class="section-tag">行动建议</p>
+          <h2>先把环境规则讲明白，再把项目逐个交给 Codex。</h2>
+        </div>
+        <a class="button primary" href="#top" id="backToTop">回到顶部</a>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
